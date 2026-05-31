@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bonne Fête Maman 🌸</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       ÉCRAN 1 — INTRO
+  ══════════════════════════════════════════════ -->
+  <div id="screen-netflix" class="screen active">
+    <div class="intro-bg">
+      <div class="petal petal-1">🌸</div>
+      <div class="petal petal-2">🌷</div>
+      <div class="petal petal-3">🌹</div>
+      <div class="petal petal-4">🌸</div>
+      <div class="petal petal-5">🌷</div>
+      <div class="petal petal-6">🌸</div>
+    </div>
+    <div class="intro-center">
+      <div class="intro-logo-wrap">
+        <span class="intro-icon">🌸</span>
+        <h1 class="intro-brand">Maman<span class="intro-flix">Flix</span></h1>
+      </div>
+      <p class="intro-tagline">Un film rien que pour toi</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       ÉCRAN 2 — SÉLECTION DE PROFIL
+  ══════════════════════════════════════════════ -->
+  <div id="screen-profile" class="screen">
+    <div class="profile-bg"></div>
+    <div class="profile-center">
+      <h1 class="profile-title">Qui regarde ?</h1>
+      <div class="profiles-row">
+        <div class="profile-card" id="profile-btn">
+          <div class="profile-avatar">
+            <img src="images/mom1.jpeg" alt="Maman" onerror="this.style.display='none'; this.parentNode.classList.add('no-img')" />
+            <div class="avatar-fallback">🌸</div>
+          </div>
+          <span class="profile-name">Maman 💕</span>
+        </div>
+      </div>
+      <p class="profile-hint">Appuie sur ton profil pour commencer ✨</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       ÉCRAN 3 — PAGE D'ACCUEIL
+  ══════════════════════════════════════════════ -->
+  <div id="screen-home" class="screen">
+    <nav class="nf-nav">
+      <div class="nav-brand">
+        <span>🌸</span>
+        <span class="nav-brand-text">MamanFlix</span>
+      </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <div class="hero-banner">
+      <div class="hero-img-wrap">
+        <img src="images/mom1.jpeg" alt="Maman" class="hero-img" />
+        <div class="hero-gradient"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge">🌸 FILM ORIGINAL · FÊTE DES MÈRES</div>
+        <h2 class="hero-title">La Plus Belle<br/>des Mamans</h2>
+        <p class="hero-desc">Un film fait avec tout l'amour du monde pour la femme la plus importante de ma vie. Pour toi, Maman. 💕</p>
+        <div class="hero-buttons">
+          <button class="btn-play" id="btn-play">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5,3 19,12 5,21"/></svg>
+            Regarder
+          </button>
+          <button class="btn-info">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><circle cx="12" cy="8" r="1" fill="currentColor"/></svg>
+            Bonne Fête 🌷
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row de vignettes -->
+    <div class="nf-row">
+      <h3 class="row-title">💕 Nos plus beaux souvenirs</h3>
+      <div class="row-items">
+        <div class="thumb-card"><img src="images/mom1.jpeg"  alt="" /><div class="thumb-overlay"><span>▶</span></div></div>
+        <div class="thumb-card"><img src="images/mom2.jpeg"  alt="" /><div class="thumb-overlay"><span>▶</span></div></div>
+        <div class="thumb-card"><img src="images/mom3.jpeg"  alt="" /><div class="thumb-overlay"><span>▶</span></div></div>
+        <div class="thumb-card"><img src="images/mom4.jpeg"  alt="" /><div class="thumb-overlay"><span>▶</span></div></div>
+        <div class="thumb-card"><img src="images/mom5.jpeg"  alt="" /><div class="thumb-overlay"><span>▶</span></div></div>
+        <div class="thumb-card"><img src="images/mom6.jpeg"  alt="" /><div class="thumb-overlay"><span>▶</span></div></div>
+        <div class="thumb-card"><img src="images/mom7.jpeg"  alt="" /><div class="thumb-overlay"><span>▶</span></div></div>
+        <div class="thumb-card"><img src="images/mom8.jpeg"  alt="" /><div class="thumb-overlay"><span>▶</span></div></div>
+        <div class="thumb-card"><img src="images/mom9.jpeg"  alt="" /><div class="thumb-overlay"><span>▶</span></div></div>
+        <div class="thumb-card"><img src="images/mom10.jpeg" alt="" /><div class="thumb-overlay"><span>▶</span></div></div>
+        <div class="thumb-card"><img src="images/mom11.jpeg" alt="" /><div class="thumb-overlay"><span>▶</span></div></div>
+        <div class="thumb-card"><img src="images/mom12.jpeg" alt="" /><div class="thumb-overlay"><span>▶</span></div></div>
+        <div class="thumb-card"><img src="images/mom13.jpeg" alt="" /><div class="thumb-overlay"><span>▶</span></div></div>
+        <div class="thumb-card"><img src="images/mom14.jpeg" alt="" /><div class="thumb-overlay"><span>▶</span></div></div>
+        <div class="thumb-card"><img src="images/mom15.jpeg" alt="" /><div class="thumb-overlay"><span>▶</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       ÉCRAN 4 — LE FILM
+  ══════════════════════════════════════════════ -->
+  <div id="screen-film" class="screen">
+    <audio id="bg-music" src="audio/music.mp3" loop></audio>
+
+    <div id="film-container">
+
+      <!-- Scène 0 : Titre -->
+      <div class="scene" id="scene-0" data-type="title">
+        <div class="title-scene-bg">
+          <div class="floating-petals">
+            <span>🌸</span><span>🌷</span><span>🌹</span><span>🌸</span><span>🌷</span><span>🌸</span><span>🌹</span><span>🌷</span>
+          </div>
+        </div>
+        <div class="title-scene-content">
+          <p class="scene-subtitle">🌸 Fête des Mères · 2025</p>
+          <h1 class="scene-main-title">La Plus Belle<br/>des Mamans</h1>
+          <p class="scene-tagline">— Un film rien que pour toi —</p>
+        </div>
+      </div>
+
+      <!-- Scène 1 -->
+      <div class="scene" id="scene-1" data-type="photo">
+        <img class="scene-photo" src="images/mom1.jpeg" alt="" />
+        <div class="scene-caption">
+          <span class="caption-icon">🌸</span>
+          <span class="caption-text">Merci pour votre amour et votre soutien, nous vous sommes reconnaissants éternellement</span>
+        </div>
+      </div>
+
+      <!-- Scène 2 -->
+      <div class="scene" id="scene-2" data-type="photo">
+        <img class="scene-photo" src="images/mom2.jpeg" alt="" />
+        <div class="scene-caption">
+          <span class="caption-icon">💕</span>
+          <span class="caption-text"> Notre repère.</span>
+        </div>
+      </div>
+
+      <!-- Scène 3 -->
+      <div class="scene" id="scene-3" data-type="photo">
+        <img class="scene-photo" src="images/mom3.jpeg" alt="" />
+        <div class="scene-caption">
+          <span class="caption-icon">🌷</span>
+          <span class="caption-text">Chaque souvenir avec toi est un trésor.</span>
+        </div>
+      </div>
+
+      <!-- Scène 4 -->
+      <div class="scene" id="scene-4" data-type="photo">
+        <img class="scene-photo" src="images/mom4.jpeg" alt="" />
+        <div class="scene-caption">
+          <span class="caption-icon">✨</span>
+          <span class="caption-text">La vraie reine, c'est toi. 👑</span>
+        </div>
+      </div>
+
+      <!-- Scène 5 -->
+      <div class="scene" id="scene-5" data-type="photo">
+        <img class="scene-photo" src="images/mom5.jpeg" alt="" />
+        <div class="scene-caption">
+          <span class="caption-icon">🤍</span>
+          <span class="caption-text">Ton sourire est notre lumière préférée.</span>
+        </div>
+      </div>
+
+      <!-- Scène 6 -->
+      <div class="scene" id="scene-6" data-type="photo">
+        <img class="scene-photo" src="images/mom6.jpeg" alt="" />
+        <div class="scene-caption">
+          <span class="caption-icon">🌹</span>
+          <span class="caption-text">Toi et Papa, êtes nos héros du quotidien.</span>
+        </div>
+      </div>
+
+      <!-- Scène 7 -->
+      <div class="scene" id="scene-7" data-type="photo">
+        <img class="scene-photo" src="images/mom7.jpeg" alt="" />
+        <div class="scene-caption">
+          <span class="caption-icon">💖</span>
+          <span class="caption-text">Tu portes le monde avec une grâce infinie.</span>
+        </div>
+      </div>
+
+      <!-- Scène 8 -->
+      <div class="scene" id="scene-8" data-type="photo">
+        <img class="scene-photo" src="images/mom8.jpeg" alt="" />
+        <div class="scene-caption">
+          <span class="caption-icon">🌸</span>
+          <span class="caption-text">La maman des futurs généraux InchaAllah</span>
+        </div>
+      </div>
+
+      <!-- Scène 9 -->
+      <div class="scene" id="scene-9" data-type="photo">
+        <img class="scene-photo" src="images/mom9.jpeg" alt="" />
+        <div class="scene-caption">
+          <span class="caption-icon"></span>
+          <span class="caption-text">Je souhaite à tous les gens du monde d'avoir une mère comme toi</span>
+        </div>
+      </div>
+
+      <!-- Scène 10 -->
+      <div class="scene" id="scene-10" data-type="photo">
+        <img class="scene-photo" src="images/mom10.jpeg" alt="" />
+        <div class="scene-caption">
+          <span class="caption-icon">🌺</span>
+          <span class="caption-text">Ta force nous inspire chaque jour .</span>
+        </div>
+      </div>
+
+      <!-- Scène 11 -->
+      <div class="scene" id="scene-11" data-type="photo">
+        <img class="scene-photo" src="images/mom11.jpeg" alt="" />
+        <div class="scene-caption">
+          <span class="caption-icon">💐</span>
+          <span class="caption-text">Merci d'avoir tout donné sans jamais rien demander.</span>
+        </div>
+      </div>
+
+      <!-- Scène 12 -->
+      <div class="scene" id="scene-12" data-type="photo">
+        <img class="scene-photo" src="images/mom12.jpeg" alt="" />
+        <div class="scene-caption">
+          <span class="caption-icon">🌷</span>
+          <span class="caption-text">Tout mon amour pour toi aujourd’hui et toujours..</span>
+        </div>
+      </div>
+
+      <!-- Scène 13 -->
+      <div class="scene" id="scene-13" data-type="photo">
+        <img class="scene-photo" src="images/mom13.jpeg" alt="" />
+        <div class="scene-caption">
+          <span class="caption-icon">🤍</span>
+          <span class="caption-text">Tu es la meilleure maman du monde.</span>
+        </div>
+      </div>
+
+      <!-- Scène 14 -->
+      <div class="scene" id="scene-14" data-type="photo">
+        <img class="scene-photo" src="images/mom14.jpeg" alt="" />
+        <div class="scene-caption">
+          <span class="caption-icon">🌸</span>
+          <span class="caption-text">Votre amour et vos sacrifices sont notre motivation pour réussir et vous rendre fiers.</span>
+        </div>
+      </div>
+
+      <!-- Scène 15 : DERNIÈRE PHOTO -->
+      <div class="scene" id="scene-15" data-type="final">
+        <img class="scene-photo final-photo" src="images/mom15.jpeg" alt="" />
+        <div class="final-overlay">
+          <div class="final-flowers">🌸🌷🌹</div>
+          <h2 class="final-title">Bonne Fête,<br/>Maman</h2>
+          <p class="final-sub">Nous t'aimons plus que les mots ne peuvent le dire.</p>
+          <div class="final-hearts-row">💕 &nbsp; 🌸 &nbsp; 💕</div>
+          <button class="btn-replay" id="btn-replay">↺ Revoir depuis le début</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Barre de navigation -->
+    <div class="film-nav">
+      <button id="film-prev">←</button>
+      <div class="film-progress">
+        <div id="film-bar"></div>
+      </div>
+      <button id="film-next">→</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
